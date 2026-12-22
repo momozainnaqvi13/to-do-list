@@ -16,4 +16,9 @@ Créer un petit programme pour gérer une liste de tâches et suivre son dévelo
 ## Technologies utilisées
 - Python
 - Git et GitHub
-- VS Code
+- VS Codegit add README.md
+
+## Comment exécuter
+1. Installer Python 3.
+2. Ouvrir le dossier du projet dans VS Code.
+3. Dans le terminal, taper : python src/main.py
