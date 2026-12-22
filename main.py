@@ -1,4 +1,10 @@
+import json
+import os
+
 taches = []
+if os.path.exists("taches.json"):
+    with open("taches.json", encoding="utf-8") as f:
+        taches = json.load(f)
 
 def ajouter():
     titre = input("Nouvelle tâche : ")
@@ -32,4 +38,6 @@ while True:
     elif choix == "4":
         terminer()
     elif choix == "0":
+        with open("taches.json", "w", encoding="utf-8") as f:
+            json.dump(taches, f)
         break
